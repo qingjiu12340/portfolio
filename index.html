@@ -374,7 +374,7 @@
       </div>
 
       <details class="artifact">
-        <summary>可复核证据：查看差评提取结构化 Prompt 与去水军规则</summary>
+        <summary>可复核证据：查看差评提取结构化 Prompt、去水军规则与可运行脚本</summary>
         <div class="artifact-body">
           <div class="code-sample">【前置确定性过滤（Python）】
 1. 剔除字数 &lt; 8 字、默认好评、重复度 &gt; 85% 的刷单模板评语；
@@ -384,6 +384,7 @@
 - category: 仅允许 ["物理缺陷", "宣传预期差", "使用门槛", "售后盲区"] 四选一
 - evidence_quote: 必须逐字摘录用户原话（严禁模型自行总结改写，缺失则丢弃该条）
 - actionable_fix: 对应产品改进点或详情页首屏避坑话术（≤ 25 字）</div>
+          <p style="margin-top:10px;"><a href="https://github.com/qingjiu12340/portfolio/blob/main/demos/review_cleaner.py" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;text-decoration:none;">查看可运行 Python 清洗与原话防幻觉校验脚本 →</a></p>
         </div>
       </details>
     </article>
@@ -456,13 +457,14 @@
       </div>
 
       <details class="artifact">
-        <summary>可复核证据：查看中小微招投标四维排雷评分口径</summary>
+        <summary>可复核证据：查看中小微招投标四维排雷评分口径与可运行脚本</summary>
         <div class="artifact-body">
           <div class="code-sample">【四项一票否决红线】
 1. 资质红线：出现“特级 / 一级总包 / 国家级奖项加分”直接标红拦截；
 2. 业绩红线：要求“近 3 年单项合同 ≥ 5000 万”或“省级以上同类业绩 ≥ 3 项”直接拦截；
 3. 资金红线：投标保证金 &gt; 10 万元或要求垫资比例 &gt; 40% 直接拦截；
 4. 隐性控标：交由大模型扫读技术规范书，检出“指定单一品牌/非国标专利参数”即标黄预警。</div>
+          <p style="margin-top:10px;"><a href="https://github.com/qingjiu12340/portfolio/blob/main/demos/tender_filter.py" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;text-decoration:none;">查看可运行 Python 四维正则排雷脚本 →</a></p>
         </div>
       </details>
     </article>
@@ -571,6 +573,18 @@
           </div>
         </div>
       </div>
+
+      <details class="artifact">
+        <summary>可复核证据：查看出海背调卡固定四段模板与初芒工具详情页</summary>
+        <div class="artifact-body">
+          <div class="code-sample">【出海企业一页背调卡固定四段结构】
+1. 卖什么产品：核对官网主推 SKU、价格带与近 90 天上新节奏；
+2. 哪个渠道弱：比对官网、社媒与公开招聘，定位内容更新断层或投放缺口；
+3. 买家骂什么：摘录终端差评最高频的 2 个真实槽点（附原话）；
+4. 怎么切入聊：围绕上述短板写 80 字以内去广告味首封沟通稿。</div>
+          <p style="margin-top:10px;"><a href="./chumang.html" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;text-decoration:none;">打开初芒多平台内容自检工具详情页 →</a></p>
+        </div>
+      </details>
     </article>
   </section>
 
